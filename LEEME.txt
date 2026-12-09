@@ -1,0 +1,19 @@
+====================================================
+🍣 CREADOR DE INVENTARIO DIARIO v2 — MR SUSHI
+====================================================
+
+NOVEDADES EN ESTA VERSIÓN (v2):
+1. TODAS LAS COLUMNAS / SECCIONES EN ORDEN EXACTO:
+   - 🥦 INSUMOS FRESCOS (25 insumos en orden original)
+   - 🥤 AGUAS Y REFRESCOS (8 bebidas en orden original)
+   - 📦 OTROS INSUMOS (12 insumos en orden original)
+   - 🍽️ PREPARADOS (7 preparados en orden original)
+   - ❓ ¿QUÉ SE VA A PREPARAR?
+   - 🚨 RESUMEN DE FALTANTES Y POR TERMINARSE
+   - 💬 ¡Buenos días! ☀️
+
+2. REORDENAR COLUMNAS / SECCIONES E INSUMOS:
+   - Usa los botones ▲ y ▼ en el encabezado de cada sección para cambiar su posición arriba o abajo (o arrastra desde el ícono ☰).
+   - Usa las flechitas ▲ y ▼ junto a cada insumo para reordenar los productos dentro de su columna (o arrástralos incluso entre categorías).
+   - El reporte de WhatsApp y la captura de imagen respetan automáticamente el nuevo orden que elijas.
+   - En ⚙️ (Configuración) tienes el botón "Restaurar Orden Original de Secciones" si deseas volver al orden base.
